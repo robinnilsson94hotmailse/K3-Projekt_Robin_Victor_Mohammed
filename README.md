@@ -1,5 +1,13 @@
 # K3-Projekt_Robin_Victor_Mohammed
 
+### Projektets syfte ###
+Att fördjupa oss inom C#.
+
+---
+### Projektbeskrivning ###
+Kommer senare
+
+---
 ### Teamets arbetssätt:
 
 - 1-8 är generella principer för arbetssätt .
