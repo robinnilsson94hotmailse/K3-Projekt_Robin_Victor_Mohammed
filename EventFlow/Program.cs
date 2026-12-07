@@ -13,7 +13,7 @@ namespace EventFlow
                 new Event("Fotbollsturnering", "En lokal fotbollsturnering", new DateTime(2027, 2, 21, 17, 0, 0))
             };
 
-            Console.WriteLine("Träningspass: ");
+            Console.WriteLine("Evenemang: ");
 
             foreach (Event eventItem in events)
             {
