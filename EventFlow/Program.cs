@@ -7,13 +7,17 @@ namespace EventFlow
     {
         static void Main(string[] args)
         {
+            Category musicCategory = new Category(1, "Musik");
+            Category sportsCategory = new Category(2, "Sport");
+
             List<Event> events = new List<Event>
             {
-                new Event("Livekonsert", "En kväll med livemusik", new DateTime(2027, 2, 20, 18, 0, 0)),
-                new Event("Fotbollsturnering", "En lokal fotbollsturnering", new DateTime(2027, 2, 21, 17, 0, 0))
+                new Event("Livekonsert", "En kväll med livemusik", new DateTime(2027, 2, 20, 18, 0, 0), musicCategory),
+                new Event("Fotbollsturnering", "En lokal fotbollsturnering", new DateTime(2027, 2, 21, 17, 0, 0), sportsCategory)
             };
 
             Console.WriteLine("Evenemang: ");
+            Console.WriteLine("-------------------------");
 
             foreach (Event eventItem in events)
             {
