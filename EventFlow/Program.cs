@@ -10,10 +10,13 @@ namespace EventFlow
             Category musicCategory = new Category(1, "Musik");
             Category sportsCategory = new Category(2, "Sport");
 
+            Organizer malmoCultureHouse = new Organizer(1, "Malmö Kulturhus");
+            Organizer malmoSportsOrganization = new Organizer(2, "Malmö Idrottsförening");
+
             List<Event> events = new List<Event>
             {
-                new Event("Livekonsert", "En kväll med livemusik", new DateTime(2027, 2, 20, 18, 0, 0), musicCategory),
-                new Event("Fotbollsturnering", "En lokal fotbollsturnering", new DateTime(2027, 2, 21, 17, 0, 0), sportsCategory)
+                new Event("Livekonsert", "En kväll med livemusik", new DateTime(2027, 2, 20, 18, 0, 0), musicCategory, malmoCultureHouse),
+                new Event("Fotbollsturnering", "En lokal fotbollsturnering", new DateTime(2027, 2, 21, 17, 0, 0), sportsCategory, malmoSportsOrganization)
             };
 
             Console.WriteLine("Evenemang: ");
