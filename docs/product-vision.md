@@ -33,5 +33,9 @@ För att hålla projektet på en rimlig nivå väljer vi att inte bygga följand
 ### 4. Frågor och osäkerheter att följa upp ###
 - Hur ska vi hantera avanmälningar om en besökare inte längre vill delta?
 
+(Förslag 1: Varje anmälan får ett unikt boknings-ID som kan användas som referens. Besökaren sparar ID:t när den får bekräftelse och kan använda det senare om den vill avboka, så att rätt plats blir ledig igen i databasen.)
 - Hur ska systemet informera besökaren om att anmälningstiden har passerat?
 
+(Förslag 1: Dölj evenemanget när anmälningstiden har gått ut.)
+
+(Förslag 2: Dölj anmälningsknappen och visa en text direkt under den med en funktion som också kontrollerar dagens datum.)
