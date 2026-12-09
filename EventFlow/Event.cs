@@ -5,19 +5,22 @@ namespace EventFlow
     public class Event
     {
         public string EventTitle { get; }
-        public string EventDesc { get; }
+        public string EventDescription { get; }
         public DateTime StartsAt { get; }
+        public Category EventCategory { get; }
 
-        public Event(string eventTitle, string eventDesc, DateTime startsAt)
+        public Event(string eventTitle, string eventDescription, DateTime startsAt, Category eventCategory)
         {
             EventTitle = eventTitle;
-            EventDesc = eventDesc;
+            EventDescription = eventDescription;
             StartsAt = startsAt;
+            EventCategory = eventCategory;
+
         }
 
         public string GetDesc()
         {
-            return $"{EventTitle}: {EventDesc} - {StartsAt:yyyy-MM-dd HH:mm}";
+            return $"[{EventCategory.CategoryName}] {EventTitle}: \n{EventDescription} - {StartsAt:yyyy-MM-dd HH:mm}\n";
         }
     }
 }
