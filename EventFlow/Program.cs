@@ -51,17 +51,20 @@ namespace EventFlow
 
         static int SearchEventById()
         {
-            Console.Write("Vilket evenemang vill du hitta genom ID?: ");
-            string Id = Console.ReadLine();
-
-            while(!int.TryParse(Id, out int input))
+            while (true)
             {
-                Console.WriteLine($"Input ska vara ett nummer! Försök igen");
                 Console.Write("Vilket evenemang vill du hitta genom ID?: ");
-                Id = Console.ReadLine();
-            }
+                string Id = Console.ReadLine();
 
-            return input;  
+                if(!int.TryParse(Id, out int input))
+                {
+                    Console.WriteLine($"Input ska vara ett nummer! Försök igen");
+                }
+                else
+                {
+                    return input;
+                }
+            }  
         }
     }
 }
