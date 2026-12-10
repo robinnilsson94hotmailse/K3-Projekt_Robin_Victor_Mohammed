@@ -16,16 +16,52 @@ namespace EventFlow
             List<Event> events = new List<Event>
             {
                 new Event(1, "Livekonsert", "En kväll med livemusik", new DateTime(2027, 2, 20, 18, 0, 0), musicCategory, malmoCultureHouse, "Malmö"),
-                new Event(2, "Fotbollsturnering", "En lokal fotbollsturnering", new DateTime(2027, 2, 21, 17, 0, 0), sportsCategory, malmoSportsOrganization, "Malmö")
+                new Event(2, "Fotbollsturnering", "En lokal fotbollsturnering", new DateTime(2027, 2, 21, 17, 0, 0), sportsCategory, malmoSportsOrganization, "Malmö"),
+                new Event(1, "Filmkväll", "En kväll med livemusik", new DateTime(2027, 2, 20, 18, 0, 0), musicCategory, malmoCultureHouse, "Malmö")
+
             };
+            
+            Dictionary<int, Event> eventsById = new Dictionary<int, Event>();
+            foreach (Event eventItem in events)
+            {
+                bool confirmAdd = eventsById.TryAdd(eventItem.EventId, eventItem);
+                if (!confirmAdd)
+                {
+                    Console.WriteLine($"Följande evenemang kunde inte läggas till i Dictionary på grund av dublett Id: \n{eventItem.GetDesc()}");
+                }
+            }
+
+            /*foreach(KeyValuePair<int, Event> eventById in eventsById)
+            {
+                Console.Write($"{eventById.Key}: ");
+                Console.WriteLine(eventById.Value.ToString());
+            }*/
 
             Console.WriteLine("Evenemang: ");
             Console.WriteLine("-------------------------");
 
-            foreach (Event eventItem in events)
+            Event gaming = new Event(1, "Gaming", "En kväll med livemusik", new DateTime(2027, 2, 20, 18, 0, 0), musicCategory, malmoCultureHouse, "Malmö");
+            Console.WriteLine(gaming);
+
+            //foreach (Event eventItem in events)
+            //{
+            //    Console.WriteLine(eventItem.GetDesc());
+            //}
+        }
+
+        static int SearchEventById()
+        {
+            Console.Write("Vilket evenemang vill du hitta genom ID?: ");
+            string Id = Console.ReadLine();
+
+            while(!int.TryParse(Id, out int input))
             {
-                Console.WriteLine(eventItem.GetDesc());
+                Console.WriteLine($"Input ska vara ett nummer! Försök igen");
+                Console.Write("Vilket evenemang vill du hitta genom ID?: ");
+                Id = Console.ReadLine();
             }
+
+            return input;  
         }
     }
 }

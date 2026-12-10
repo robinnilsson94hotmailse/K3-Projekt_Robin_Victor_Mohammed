@@ -31,5 +31,10 @@ namespace EventFlow
                 $"\n    Organizer: {EventOrganizer.OrganizerName}" +
                 $"\n    Location: {EventLocation}\n";
         }
+
+        /*public override string ToString()
+        {
+            return GetDesc();
+        }*/
     }
 }
