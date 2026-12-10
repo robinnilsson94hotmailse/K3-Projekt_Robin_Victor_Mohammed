@@ -32,9 +32,9 @@ namespace EventFlow
                 $"\n    Location: {EventLocation}\n";
         }
 
-        /*public override string ToString()
+        public override string ToString()
         {
             return GetDesc();
-        }*/
+        }
     }
 }

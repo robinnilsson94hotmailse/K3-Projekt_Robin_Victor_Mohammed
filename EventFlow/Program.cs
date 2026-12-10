@@ -31,6 +31,16 @@ namespace EventFlow
                 }
             }
 
+            int Id = SearchEventById();
+            if (!eventsById.ContainsKey(Id))
+            {
+                Console.WriteLine($"Det finns inget evenemang finns med Id \"{Id}\".");
+            }
+            else
+            {
+                Console.WriteLine(eventsById[Id]);
+            }
+
             /*foreach(KeyValuePair<int, Event> eventById in eventsById)
             {
                 Console.Write($"{eventById.Key}: ");
@@ -39,9 +49,6 @@ namespace EventFlow
 
             Console.WriteLine("Evenemang: ");
             Console.WriteLine("-------------------------");
-
-            Event gaming = new Event(1, "Gaming", "En kväll med livemusik", new DateTime(2027, 2, 20, 18, 0, 0), musicCategory, malmoCultureHouse, "Malmö");
-            Console.WriteLine(gaming);
 
             //foreach (Event eventItem in events)
             //{
