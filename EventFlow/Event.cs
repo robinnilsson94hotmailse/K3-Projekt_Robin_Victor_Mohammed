@@ -28,6 +28,7 @@ namespace EventFlow
             return $"[{EventCategory.CategoryName}] {EventId}: {EventTitle}: " +
                 $"\n    Description: {EventDescription} " +
                 $"\n    Start time: {StartsAt:yyyy-MM-dd HH:mm}" +
+                $"\n    Category: {EventCategory.CategoryName}" +
                 $"\n    Organizer: {EventOrganizer.OrganizerName}" +
                 $"\n    Location: {EventLocation}\n";
         }
