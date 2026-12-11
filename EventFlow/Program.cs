@@ -19,8 +19,6 @@ namespace EventFlow
             {
                 new Event(1, "Livekonsert", "En kväll med livemusik", new DateTime(2027, 2, 20, 18, 0, 0), musicCategory, malmoCultureHouse, "Malmö"),
                 new Event(2, "Fotbollsturnering", "En lokal fotbollsturnering", new DateTime(2027, 2, 21, 17, 0, 0), sportsCategory, malmoSportsOrganization, "Malmö"),
-                new Event(1, "Filmkväll", "En kväll med livemusik", new DateTime(2027, 2, 20, 18, 0, 0), musicCategory, malmoCultureHouse, "Malmö")
-
             };
             
             //Dictionary to copy objects from List "events" and assigns unique values for event objects, excludes objects with duplicate IDs
@@ -34,12 +32,6 @@ namespace EventFlow
                 }
             }
 
-            /*foreach(KeyValuePair<int, Event> eventById in eventsById)
-            {
-                Console.Write($"{eventById.Key}: ");
-                Console.WriteLine(eventById.Value.ToString());
-            }*/
-
             //Prints out Event list, using List "events"
             Console.WriteLine("Evenemang: ");
             Console.WriteLine("-------------------------");
@@ -49,7 +41,7 @@ namespace EventFlow
                 Console.WriteLine(eventItem.GetDesc());
             }
 
-            //Search method through Dictionary "eventsById", where all events in collection have unique Id
+            //Search method is called to browse through Dictionary "eventsById", based on user input
             int SearchId = SearchEventById();
             if (!eventsById.ContainsKey(SearchId))
             {
