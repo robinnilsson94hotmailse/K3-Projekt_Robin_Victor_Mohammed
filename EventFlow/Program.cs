@@ -43,13 +43,13 @@ namespace EventFlow
 
             //Search method is called to browse through Dictionary "eventsById", based on user input
             int SearchId = SearchEventById();
-            if (!eventsById.ContainsKey(SearchId))
+            if (eventsById.TryGetValue(SearchId, out Event foundEvent))
             {
-                Console.WriteLine($"Det finns inget evenemang finns med Id \"{SearchId}\".");
+                Console.WriteLine(foundEvent);
             }
             else
             {
-                Console.WriteLine(eventsById[SearchId]);
+                Console.WriteLine($"Det finns inget evenemang finns med Id \"{SearchId}\".");
             }
         }
 
