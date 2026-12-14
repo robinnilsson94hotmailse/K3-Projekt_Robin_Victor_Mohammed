@@ -49,7 +49,7 @@ namespace EventFlow
             }
             else
             {
-                Console.WriteLine($"Det finns inget evenemang finns med Id \"{SearchId}\".");
+                Console.WriteLine($"Det finns inget evenemang med Id \"{SearchId}\".");
             }
         }
 
