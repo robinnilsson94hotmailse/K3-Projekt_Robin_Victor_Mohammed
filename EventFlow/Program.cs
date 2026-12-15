@@ -60,7 +60,14 @@ namespace EventFlow
                 Console.WriteLine($"Det finns inget evenemang med Id \"{SearchId}\".");
             }
 
-
+            var eventsByCategory = events.GroupBy(eventItem => eventItem.EventCategory.CategoryName);
+            Console.WriteLine("Antal evenemang per kategori: ");
+            Console.WriteLine("-------------------------");
+            foreach (var group in eventsByCategory)
+            {
+                Console.WriteLine($"{group.Key}: {group.Count()}");
+            }
+            Console.WriteLine();
         }
 
         //Method called for user input, searches through events with ID, includes exception-handling
