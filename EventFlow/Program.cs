@@ -60,12 +60,29 @@ namespace EventFlow
                 Console.WriteLine($"Det finns inget evenemang med Id \"{SearchId}\".");
             }
 
+            
             var eventsByCategory = events.GroupBy(eventItem => eventItem.EventCategory.CategoryName);
             Console.WriteLine("Antal evenemang per kategori: ");
             Console.WriteLine("-------------------------");
             foreach (var group in eventsByCategory)
             {
                 Console.WriteLine($"{group.Key}: {group.Count()}");
+            }
+            Console.WriteLine();
+
+            Console.Write("Vilken kategori vill du söka på?: ");
+            string categoryInput = (Console.ReadLine() ?? "").Trim();
+
+            var categoryQuery = events
+                .Where(eventItem => eventItem.EventCategory.CategoryName.Equals(categoryInput, StringComparison.OrdinalIgnoreCase))
+                .OrderBy(eventItem => eventItem.StartsAt)
+                .Select(eventItem => eventItem.GetDesc());
+
+            Console.WriteLine($"Evenemang i kategorin {categoryInput}: ");
+            Console.WriteLine("-------------------------");
+            foreach (string line in categoryQuery)
+            {
+                Console.WriteLine(line);
             }
             Console.WriteLine();
         }
