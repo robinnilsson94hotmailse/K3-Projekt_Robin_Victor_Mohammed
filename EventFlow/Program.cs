@@ -73,16 +73,24 @@ namespace EventFlow
             Console.Write("Vilken kategori vill du söka på?: ");
             string categoryInput = (Console.ReadLine() ?? "").Trim();
 
-            var categoryQuery = events
+            List<string> categoryResult = events
                 .Where(eventItem => eventItem.EventCategory.CategoryName.Equals(categoryInput, StringComparison.OrdinalIgnoreCase))
                 .OrderBy(eventItem => eventItem.StartsAt)
-                .Select(eventItem => eventItem.GetDesc());
+                .Select(eventItem => eventItem.GetDesc())
+                .ToList();
 
             Console.WriteLine($"Evenemang i kategorin {categoryInput}: ");
             Console.WriteLine("-------------------------");
-            foreach (string line in categoryQuery)
+            if (categoryResult.Count == 0)
             {
-                Console.WriteLine(line);
+                Console.WriteLine($"Inga evenemang hittades i kategorin \"{categoryInput}\".");
+            }
+            else
+            {
+                foreach (string line in categoryResult)
+                {
+                    Console.WriteLine(line);
+                }
             }
             Console.WriteLine();
         }
