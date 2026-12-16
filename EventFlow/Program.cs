@@ -73,7 +73,7 @@ namespace EventFlow
             Console.Write("Vilken kategori vill du söka på?: ");
             string categoryInput = (Console.ReadLine() ?? "").Trim();
 
-            List<string> categoryResult = events
+            List<string> categoryResult = eventsById.Values
                 .Where(eventItem => eventItem.EventCategory.CategoryName.Equals(categoryInput, StringComparison.OrdinalIgnoreCase))
                 .OrderBy(eventItem => eventItem.StartsAt)
                 .Select(eventItem => eventItem.GetDesc())
