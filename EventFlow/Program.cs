@@ -62,7 +62,6 @@ namespace EventFlow
 
             // Groups events by category and counts how many events each category contains.
             var eventsByCategory = events.GroupBy(eventItem => eventItem.EventCategory.CategoryName);
-            var eventsByCategory = events.GroupBy(eventItem => eventItem.EventCategory.CategoryName);
             Console.WriteLine("Antal evenemang per kategori: ");
             Console.WriteLine("-------------------------");
             foreach (var group in eventsByCategory)
