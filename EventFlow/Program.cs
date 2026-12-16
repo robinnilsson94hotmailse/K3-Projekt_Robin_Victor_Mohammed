@@ -75,9 +75,9 @@ namespace EventFlow
 
             // Filters events by category, sorts them by start date and selects their descriptions.
             List<string> categoryResult = eventsById
-                .Where(eventItem => eventItem.EventCategory.CategoryName.Equals(categoryInput, StringComparison.OrdinalIgnoreCase))
-                .OrderBy(eventItem => eventItem.StartsAt)
-                .Select(eventItem => eventItem.GetDesc())
+                .Where(eventItem => eventItem.Value.EventCategory.CategoryName.Equals(categoryInput, StringComparison.OrdinalIgnoreCase))
+                .OrderBy(eventItem => eventItem.Value.StartsAt)
+                .Select(eventItem => eventItem.Value.GetDesc())
                 .ToList();
 
             Console.WriteLine($"Evenemang i kategorin {categoryInput}: ");
