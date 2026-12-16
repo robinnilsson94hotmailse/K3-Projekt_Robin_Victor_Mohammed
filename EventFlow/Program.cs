@@ -24,9 +24,9 @@ namespace EventFlow
             {
                 new Event(1, "Livekonsert", "En kväll med livemusik.", new DateTime(2027, 2, 20, 18, 0, 0), musicCategory, malmoCultureHouse, "Malmö Kulturhus"),
                 new Event(2, "Fotbollsturnering", "En lokal fotbollsturnering.", new DateTime(2027, 2, 21, 17, 0, 0), sportsCategory, malmoSportsOrganization, "Malmö Idottsplats"),
-                new Event(3, "Konstutställning", "En utställning med lokal konst.", new DateTime(2027, 2, 25, 17, 0, 0), cultureCategory, malmoCultureHouse, "Galleri Malmö"),
+                new Event(3, "Konstutställning", "En utställning med lokal konst.", new DateTime(2027, 4, 25, 18, 0, 0), cultureCategory, malmoCultureHouse, "Galleri Malmö"),
                 new Event(4, "Familjedag", "Aktiviteter för hela familjen.", new DateTime(2027, 3, 1, 15, 0, 0), familyCategory, eventMalmo, "Folkets Park"),
-                new Event(5, "Movie Night", "En sen natt där besökare kollar på en film.", new DateTime(2027, 4, 4, 18, 0, 0), cultureCategory, malmoCultureHouse, "Malmö Filmfestival")
+                new Event(5, "Movie Night", "En sen natt där besökare kollar på en film.", new DateTime(2027, 2, 14, 18, 0, 0), cultureCategory, malmoCultureHouse, "Malmö Filmfestival")
             };
             
             //Dictionary to copy objects from List "events" and assigns unique values for event objects, excludes objects with duplicate IDs
@@ -74,7 +74,7 @@ namespace EventFlow
             string categoryInput = (Console.ReadLine() ?? "").Trim();
 
             // Filters events by category, sorts them by start date and selects their descriptions.
-            List<string> categoryResult = events
+            List<string> categoryResult = eventsById
                 .Where(eventItem => eventItem.EventCategory.CategoryName.Equals(categoryInput, StringComparison.OrdinalIgnoreCase))
                 .OrderBy(eventItem => eventItem.StartsAt)
                 .Select(eventItem => eventItem.GetDesc())
