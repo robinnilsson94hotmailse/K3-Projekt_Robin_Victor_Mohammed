@@ -1,3 +1,8 @@
+<div align="right">
+  <a href="README.sv.md">🇸🇪 Svenska</a> | 
+  <b>English</b>
+</div>
+
 # K3-Projekt_Robin_Victor_Mohammed
 
 ### Purpose of project
