@@ -1,82 +1,92 @@
 # K3-Projekt_Robin_Victor_Mohammed
 
-### Projektets syfte ###
-Att fördjupa oss inom C#.
+### Purpose of project
+The purpose of this project is to delve deeper into C#, strengthening and enhancing our competencies and skills in the language, as well as 
+in building .NET applications that integrate with databases and web interfaces. Specifically, user input (such as registrations) provided 
+via the interface will be saved through the .NET backend application. The project aims to foster a better understanding of and greater 
+proficiency in implementing a larger digital ecosystem, comprising a .NET backend, a web interface, and a database.
 
 ---
-### Projektbeskrivning ###
-Kommer senare
+### Project description
+**NOTE:** all the information and data present in any source code/file (including this README) is entirely fictional, and is only for the 
+purpose of testing and learning. Any reference to real-world examples is purely coincidental.
+
+**Description:** Malmo wants to extend the features of Eventflow (website where visitiors can search for upcoming events and register). Based 
+on the previous project (K2-Eventflow), this project aims to extend the priorities and features of Eventflow in terms of providing a .NET 
+backend that saves relevant input and data, such as registrations. Previously the inputs a user would make on the web page for Eventflow 
+would not truly save any details. This project will implement such feature.
 
 ---
-### Teamets arbetssätt:
+### Team Workflow:
 
-- 1-8 är generella principer för arbetssätt .
+- Points 1–8 outline general working principles.
 
-- 9-12 är arbetssättet som används vid början av ett uppdrag.
+- Points 9–12 describe the process followed at the start of a task.
 
-- 13 är vad som görs vid slutet av uppdraget.
+- Point 13 covers the steps taken at the end of a task.
 
-- 14 Visar vad teamet gör vid oförväntade händelser eller hinder.
+- Point 14 details how the team handles unexpected events or obstacles.
 
-**Generella principer för arbetssätt**
+**General Working Principles**
 
-1. All pågående arbete ska ske i en separat feature branch (i form av Github flow) och sedan mergas med main genom Pull Request.
+1. All ongoing work must take place in a separate feature branch (following the GitHub Flow model) and subsequently be merged into the main 
+branch via a Pull Request.
 
-2. Commits ska vara små och regelbunden, istället för en enda stor commit för en branch (bra exempel är att varje acceptanskriterium för en user story ska ha en commit).
+2. Commits should be small and frequent, rather than consisting of one large commit per branch (for example, ideally, each acceptance 
+criterion for a user story should correspond to its own commit).
 
-3. Alla ska granska varandras Pull request och godkänna den innan merge.
+3. Every Pull Request must be reviewed and approved by other team members before it can be merged.
 
-4. Arbetet sker mestadels individuellt, men allt ska eventuellt granskas av andra medlemmar.
+4. While most work is performed individually, all output is subject to review by other team members.
 
-5. Vi planerar och strukturerar när uppgifterna ska göras, alltså i vilken ordning. 
+5. We plan and structure the execution of tasks, determining the order in which they are to be completed. 
 
-6. Vi jobbar agilt och träffas via möte vid behov av att ta sig an en ny och större uppgift, eller en stor förändring.
-   
-7. Backloggkorten bestämmer vad vi ska arbeta med.
+6. We work in an agile manner and meet whenever it is necessary to take on a new, larger task or a major change.
 
-8. Frågor ska vara öppna och uppmuntras genom arbetet.
+7. The backlog cards determine what we will work on.
 
-**Arbetssättet som används vid början av uppdrag**
+8. Questions should be open-ended and are encouraged throughout the work process.
 
-9. Varje gång vi får instruktioner för nytt mål så ska vi spendera varsin 10 minuter för att läsa igenom instruktionerna noggrant och bekräfta att vi har alla förstått.
+**Working method at the start of an assignment**
 
-10. Diskutera vilka uppgifter kan göras parallellt, och vilka som kan göras enskilt. Och delegera (Även UserStorys) ut så att alla vet vad de ska göra.
+9. Each time we receive instructions for a new objective, we will each spend 10 minutes reading through the instructions carefully to ensure that everyone has understood them.
 
-11. Innan vi pushar något eller implementerar så ska det skrivas i google docs först så att alla kan läsa igenom.
+10. Discuss which tasks can be performed in parallel and which can be handled individually. Delegate tasks (including User Stories) so that everyone knows what they are responsible for.
 
-12. Vi roterar vid varje uppdrag vem som kan bli Product Owner och Scrum Master.
+11. Before pushing any code or implementing changes, the work must first be documented in Google Docs so that everyone can review it.
 
-**Vad som görs vid slutet av uppdrag**
+12. For each assignment, we rotate the roles of Product Owner and Scrum Master.
 
-13. Planera exit point och hur vi ska redovisa.
+**Procedures at the end of an assignment**
 
-**Sjukdom eller förseningar**
+13. Plan the exit point and determine how the work will be presented.
 
-14. Vid sjukdom kontaktar man sitt team & Malin, likaså vid förseningar.
+**Illness or delays**
+
+14. In the event of illness or delays, please notify your team and Malin.
 
 ---
 
-### Länk till GitHub-Projects
+### Link to GitHub Projects
 https://github.com/users/robinnilsson94hotmailse/projects/3/views/1
 
 ---
 ### Definition of Ready (DoR)
-Gäller för samtliga kort innan de får flyttas till **Ready**.
-
-- [ ] Formulerat ur användarperspektiv, med [som en], [vill jag], och [så att]
-- [ ] Testbara acceptanskriterier som är kopplad med kortet
-- [ ] En viss avgränsning, så att en sprint ska ha relevanta uppgifter och information
-- [ ] Innehålla Sprint Goal, ett tydligt mål med vad kortet vill uppnå
-- [ ] Innehålla User points (estimat för hur länge och komplex ett visst kort kan vara i arbete)
+Applies to all cards before they can be moved to **Ready**. 
+- [ ] Formulated from a user perspective, using [as a], [I want to], and [so that]
+- [ ] Testable acceptance criteria linked to the card
+- [ ] Clearly defined scope, ensuring sprints contain relevant tasks and information
+- [ ] Includes a Sprint Goal, a clear objective for what the card aims to achieve
+- [ ] Includes user points (an estimate of the effort and complexity involved in working on the card)
 ---
 ### Definition of Done (DoD)
-Gäller för samtliga kort innan de får flyttas till **Done**.
+Applies to all cards before they can be moved to **Done**.
 
-- [ ] Acceptanskriterierna är uppfyllda.
-- [ ] Koden ska gå att bygga & köra utan fel.
-- [ ] Relevanta tester eller manuella kontroller är utförda.
-- [ ] Ingen känslig information i koden.
-- [ ] Koden finns i en pull request kopplad till kortet.
-- [ ] Alla har granskat och godkänt Pull request.
-- [ ] Pull request är mergad till Main.
-- [ ] Tavlan är uppdaterad.
+- [ ] Acceptance criteria have been met.
+- [ ] The code must build and run without errors.
+- [ ] Relevant tests or manual checks have been performed.
+- [ ] No sensitive information is present in the code.
+- [ ] The code is contained in a pull request linked to the card.
+- [ ] The pull request has been reviewed and approved.
+- [ ] The pull request has been merged into the main branch.
+- [ ] The board is updated.
