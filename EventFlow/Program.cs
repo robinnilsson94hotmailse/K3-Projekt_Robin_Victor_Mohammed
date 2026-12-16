@@ -60,7 +60,8 @@ namespace EventFlow
                 Console.WriteLine($"Det finns inget evenemang med Id \"{SearchId}\".");
             }
 
-            
+            // Groups events by category and counts how many events each category contains.
+            var eventsByCategory = events.GroupBy(eventItem => eventItem.EventCategory.CategoryName);
             var eventsByCategory = events.GroupBy(eventItem => eventItem.EventCategory.CategoryName);
             Console.WriteLine("Antal evenemang per kategori: ");
             Console.WriteLine("-------------------------");
@@ -73,6 +74,7 @@ namespace EventFlow
             Console.Write("Vilken kategori vill du söka på?: ");
             string categoryInput = (Console.ReadLine() ?? "").Trim();
 
+            // Filters events by category, sorts them by start date and selects their descriptions.
             List<string> categoryResult = events
                 .Where(eventItem => eventItem.EventCategory.CategoryName.Equals(categoryInput, StringComparison.OrdinalIgnoreCase))
                 .OrderBy(eventItem => eventItem.StartsAt)
