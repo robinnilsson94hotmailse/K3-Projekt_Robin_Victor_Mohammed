@@ -1,4 +1,4 @@
-<div align="right">
+<div align="left">
   <b>Svenska</b> | 
   <a href="README.md">🇬🇧 English</a>
 </div>
