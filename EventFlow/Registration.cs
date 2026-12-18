@@ -4,10 +4,10 @@ namespace EventFlow
 {
     public class Registration
     {
-        public int RegistrationId { get; set; }
-        public int EventId { get; set; }
-        public string AttendeeName { get; set; }
-        public string Email { get; set; }
+        public int RegistrationId { get; }
+        public int EventId { get; }
+        public string AttendeeName { get; }
+        public string Email { get; }
 
         public Registration(int registrationId, int eventId, string attendeeName, string email)
         {
