@@ -7,6 +7,7 @@ namespace EventFlow
     {
         static void Main(string[] args)
         {
+
             //Instantiate objects for class "Category" and "Organizer"
             Category musicCategory = new Category(1, "Musik");
             Category sportsCategory = new Category(2, "Sport");
@@ -51,7 +52,7 @@ namespace EventFlow
 
             //Search method is called to browse through Dictionary "eventsById", based on user input
             int SearchId = SearchEventById();
-            if (eventsById.TryGetValue(SearchId, out Event foundEvent))
+            if (eventsById.TryGetValue(SearchId, out Event? foundEvent))
             {
                 Console.WriteLine(foundEvent);
             }
@@ -102,9 +103,9 @@ namespace EventFlow
             while (true)
             {
                 Console.Write("Vilket evenemang vill du hitta genom ID?: ");
-                string Id = Console.ReadLine();
+                string Id = Console.ReadLine() ?? "";
 
-                if(!int.TryParse(Id, out int input))
+                if (!int.TryParse(Id, out int input))
                 {
                     Console.WriteLine($"Input ska vara ett nummer! Försök igen");
                 }
